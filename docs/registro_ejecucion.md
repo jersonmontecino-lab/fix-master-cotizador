@@ -3,7 +3,7 @@
 La parte de arriba la escribe `python registrar_ejecucion.py` con la composición levantada; las secciones Observaciones y Respaldos se escriben a mano y el script las conserva.
 
 - Fecha: 2026-12-13 23:43
-- Commit del código: afe111b
+- Commit del código: 1c7b7ba
 - Docker: 29.10.1
 - Compose: 5.8.1
 - Modo: modelo simulado y tiendas simuladas, sin clave

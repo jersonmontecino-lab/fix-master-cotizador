@@ -24,3 +24,6 @@ Al terminar, ejecuta `docker compose down` desde la carpeta del cotizador.
 ## Alcance de la prueba
 
 El verificador local obtuvo 99,4 de 100 sobre el código afe111b. La ejecución actualizó el registro de Docker antes de generar el informe. La limitación A-08 sigue documentada en [limitaciones](limitaciones.md). La defensa en vivo y la calificación corresponden al evaluador.
+
+
+El código probado localmente como `afe111b` se publicó con el mismo árbol de archivos en [esta versión](https://github.com/jersonmontecino-lab/fix-master-cotizador/tree/1c7b7babc9ff452056e6ac63bfda6325dfb309fa). El informe conserva la huella local original.
