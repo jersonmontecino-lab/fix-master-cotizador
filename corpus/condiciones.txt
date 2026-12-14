@@ -1,0 +1,9 @@
+Título: Condiciones comerciales
+Como valores de ejemplo de esta entrega se consideran 60000 pesos diarios por maestro y 30000 por ayudante, y 15000 pesos de gasto menor por obra. Son valores de referencia y se confirman antes de cada presupuesto.
+Antes de cotizar se confirman las tarifas vigentes, los materiales, el traslado y el plazo.
+La forma de pago de Fix Master es un abono de 50 % al aceptar el presupuesto y el 50 % restante al término de los trabajos, salvo otro acuerdo con el cliente.
+El presupuesto tiene una validez de 10 días desde su emisión.
+Fix Master entrega una garantía de 1 año sobre los trabajos realizados, siempre que no haya intervención de terceros.
+El encargado revisa los montos antes de emitir el presupuesto. El asistente no calcula ni promete un precio final.
+El presupuesto comercial muestra el alcance, los materiales considerados, el plazo, las exclusiones, el neto, el IVA y el total. Los costos de compra, el recargo y el margen quedan solo en el documento interno.
+El margen se calcula como un recargo sobre el costo. La referencia interna es 25 % y un margen de 0 % se revisa antes de emitir.

@@ -1,0 +1,17 @@
+*
+!requirements.txt
+!servicio/
+!servicio/*.py
+!servicio/marca.png
+!servicio/marca-clara.png
+!servicio/empresa.ejemplo.json
+!interfaz/
+!interfaz/*.py
+!interfaz/inicio.html
+!interfaz/marca.png
+!corpus/
+!corpus/*.txt
+!prompts/
+!prompts/*.txt
+**/__pycache__
+**/.env*

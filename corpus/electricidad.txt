@@ -1,0 +1,6 @@
+Título: Electricidad
+Para cotizar electricidad se confirma la cantidad de puntos nuevos (enchufes, interruptores, centros de luz), el estado del tablero y si se necesita un circuito nuevo.
+Los trabajos eléctricos se ejecutan según la norma chilena y los circuitos nuevos los firma un instalador autorizado por la SEC.
+Una instalación nueva usa cable de la sección adecuada al circuito, canalización en tubo y protección con disyuntor y diferencial en el tablero.
+El cambio de enchufes e interruptores se cotiza por punto, e incluye el retiro del antiguo y la prueba de funcionamiento.
+Si el tablero no tiene protección diferencial, se recomienda agregarla antes de sumar consumos.

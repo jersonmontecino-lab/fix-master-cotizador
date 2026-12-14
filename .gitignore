@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+*.log
+docs/salidas/
+
+# Datos reales de la empresa (RUT, cuenta, firmante): solo en el equipo de Fix Master
+empresa.local.json
+muestras/

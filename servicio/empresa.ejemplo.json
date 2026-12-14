@@ -1,0 +1,18 @@
+{
+  "_nota": "Datos de ejemplo para probar el cotizador. Fix Master copia este archivo como empresa.local.json (ignorado por git) y pone sus datos reales.",
+  "razon_social": "FIX MASTER LIMITADA CONSTRUCCIÓN Y REPARACIÓN",
+  "nombre_garantia": "FIX MASTER CONSTRUCCIÓN Y REPARACIÓN LTDA.",
+  "direccion": "Dirección de ejemplo – Santiago",
+  "telefonos": "+56 9 0000 0000",
+  "rut": "76.000.000-0 (ejemplo)",
+  "banco": "BANCO DE EJEMPLO",
+  "tipo_cuenta": "CUENTA CORRIENTE",
+  "numero_cuenta": "N° 00000000 (ejemplo)",
+  "correo_pagos": "pagos@ejemplo.cl",
+  "firmante": "Nombre del firmante",
+  "cargo": "Ingeniero de proyectos",
+  "maestro": "Por definir",
+  "ayudantes": "A definir",
+  "garantia_meses": 12,
+  "vigencia_dias": 10
+}

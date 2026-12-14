@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-13T23:44:04",
+  "habla": 39.2,
+  "manos": 56,
+  "servicio": 0.11,
+  "pasos": [
+    {
+      "id": "PASO-1",
+      "estado": 200,
+      "segundos": 0.012,
+      "fallas": []
+    },
+    {
+      "id": "PASO-2",
+      "estado": 200,
+      "segundos": 0.009,
+      "fallas": []
+    },
+    {
+      "id": "PASO-3",
+      "estado": 200,
+      "segundos": 0.022,
+      "fallas": []
+    },
+    {
+      "id": "PASO-4",
+      "estado": 409,
+      "segundos": 0.015,
+      "fallas": []
+    },
+    {
+      "id": "PASO-5",
+      "estado": 200,
+      "segundos": 0.015,
+      "fallas": []
+    },
+    {
+      "id": "PASO-6",
+      "estado": 200,
+      "segundos": 0.017,
+      "fallas": []
+    },
+    {
+      "id": "PASO-7",
+      "estado": 503,
+      "segundos": 0.02,
+      "fallas": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-13 23:43",
+  "tiempos": {
+    "copia": 0.3,
+    "instalacion": 30.8,
+    "pruebas": 8.4,
+    "arranque": 1.1,
+    "total": 40.6
+  },
+  "resultados": {
+    "FRIO-1": true,
+    "FRIO-2": true,
+    "FRIO-3": true,
+    "FRIO-4": true,
+    "FRIO-5": true
+  }
+}
