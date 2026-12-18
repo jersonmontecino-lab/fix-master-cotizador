@@ -1,5 +1,9 @@
 # Fix Master Cotizador
 
+**[Ver la demostración de Fix Master · 1 minuto](https://raw.githubusercontent.com/jersonmontecino-lab/fix-master-cotizador/0c3673b6207cd8b91de42cdfc6e598161df3898d/docs/demostracion-fix-master-60s.mp4)** · [Descargar el MP4](https://github.com/jersonmontecino-lab/fix-master-cotizador/raw/0c3673b6207cd8b91de42cdfc6e598161df3898d/docs/demostracion-fix-master-60s.mp4)
+
+El video muestra cómo cotizar la pintura de 90 m², consultar las condiciones de pago y generar el PDF para el cliente. El asistente usa un modelo simulado y consulta precios en tiendas. Al final se muestra cómo continuar a mano si falta la clave del modelo real.
+
 Herramienta interna para armar presupuestos de obra de Fix Master, una empresa de reparaciones y remodelaciones de Santiago. Funciona como una mesa de trabajo: el encargado describe el trabajo como se lo pidió el cliente y la IA arma el presupuesto por partidas, con los materiales y sus cantidades (rendimiento y merma declarados), la mano de obra en días con las tarifas de referencia y los extras de toda obra (gasto menor, traslado, retiro de escombros). Cada material se cotiza en Chilemat, Sodimac, Easy y Construmart con un clic, el total queda siempre a la vista, la IA redacta la cotización con el formato de las que Fix Master envía a sus clientes y se entregan dos PDF, uno interno con costos y respaldo y otro comercial sin costos. El manual de la empresa (doce temas ficticios) responde dudas citando la fuente. La pantalla se adapta de 390 a 1500 px de ancho sin desbordes.
 
 Es el proyecto de especialización del módulo 1 en su versión aplicada a un caso propio. El alcance, los requerimientos y los criterios de aceptación están en [la ficha de diseño funcional](docs/ficha_diseno_funcional.md).
